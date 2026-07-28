@@ -1,0 +1,6 @@
+*.exe
+widget.ini
+obj/
+bin/
+# личная памятка с зашитым городом — актуальная версия теперь в README.md
+README.txt
